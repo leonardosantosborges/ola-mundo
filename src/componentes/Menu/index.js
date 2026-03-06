@@ -1,13 +1,14 @@
-import { Link } from 'react-router-dom'
-import styles from './menu.module.css'
+import styles from "./menu.module.css";
+import MenuLink from "../MenuLink";
 
 export default function Menu() {
-    return (
-        <header>
-            <nav className={styles.navegacao}>
-                <Link className={styles.link} to='/'>Início</Link>
-                <Link className={styles.link} to='/sobremim'>Sobre mim</Link>
-            </nav>
-        </header>
-    )
+  return (
+    <header>
+      <nav className={styles.navegacao}>
+        <MenuLink children="Inicio" to="/"></MenuLink>
+
+        <MenuLink children="Sobre Mim" to="/sobremim"></MenuLink>
+      </nav>
+    </header>
+  );
 }
